@@ -1,0 +1,16 @@
+{
+  "id": "webai",
+  "name": "WebAI Image",
+  "version": "1.0.0",
+  "description": "WebAI image generation with URL response support",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  },
+  "contracts": {
+    "imageGenerationProviders": ["webai"],
+    "videoGenerationProviders": ["webai"],
+    "tools": ["webai_video_status"]
+  }
+}
